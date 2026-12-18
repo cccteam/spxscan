@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.21](https://github.com/cccteam/spxscan/compare/v0.0.20...v0.0.21) (2026-12-18)
+
+
+### Code Upgrade
+
+* go =&gt; 1.27.5 ([#100](https://github.com/cccteam/spxscan/issues/100)) ([1e26990](https://github.com/cccteam/spxscan/commit/1e2699066959ad9919ab70350fa81a27f1622a79))
+
 ## [0.0.20](https://github.com/cccteam/spxscan/compare/v0.0.19...v0.0.20) (2026-11-17)
 
 
